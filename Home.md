@@ -1,5 +1,9 @@
 # axisJS – Documentation Wiki
 
+> axisJS is a light Angular-based app for generating charts. It combines with the AxisWP WordPress plugin to add rich charting capabilities to WordPress.
+
+> axisJS is built atop the Yeoman Angular generator and currently makes use of C3 to build charts.
+
 1. [[About axisJS]]
 1. [[Project goals]]
 1. [[Tutorials and HowTos]]
@@ -7,4 +11,9 @@
   1. [[Creating categorical charts]]
   1. [[Creating gauge charts]]
 1. [[For developers]]
-  1. [[About Yeoman and generator-angular]]
+  1. [[About Yeoman and `generator-angular`]]
+  1. [[Setting up a development environment]]
+  1. [[Contribution guidelines]]
+  1. [[Application structure]]
+1. [[Roadmap]]
+1. [[Changelog]]
