@@ -6,7 +6,7 @@ What sets **axisJS** apart from a lot of other charting tools is that it's built
 
 ## 2. Enable a wide array of data input methods
 
-> Although the current interface users copying and pasting from a spreadsheet into a text area, the goal is abstract this functionality so it can be easily connected to any other data source — business data or analytics feeds, for instance.
+> In the current interface, users copy and paste from a spreadsheet into a text area, though the goal is abstract this functionality so it can be easily connected to any other data source — business data or analytics feeds, for instance.
 
 ## 3. Be modular enough to allow charting frameworks to easily be replaced
 
@@ -14,6 +14,12 @@ What sets **axisJS** apart from a lot of other charting tools is that it's built
 
 ## 4. Allow for straight-forward customisation and styling
 
+> Any tool that doesn't let newsrooms set their own styles on charts isn't very useful. axisJS is built to allow easy styling of charts and to ensure users stay within those styles.
+
 ## 5. Allow for easy integration into existing content management systems
 
+> While currently this is limited to WordPress via the [Axis for WordPress](http://github.com/times/Axis) plugin, a goal is to abstract output formats to an extent that embedding axisJS in any CMS will be a fairly straight-forward endeavour.
+
 ## 6. Allow journalists to easily create charts that are embeddable across a wide array of devices and media
+
+> Charts should look amazing, regardless of the platform they're viewed on. Mobile usually gets the short end of the stick when it comes to charting, but this doesn't have to be the case.
