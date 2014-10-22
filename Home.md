@@ -11,7 +11,7 @@
   1. [[Creating categorical charts]]
   1. [[Creating gauge charts]]
 1. [[For developers]]
-  1. [[About Yeoman and `generator-angular`]]
+  1. [[About Yeoman and generator-angular]]
   1. [[Setting up a development environment]]
   1. [[Contribution guidelines]]
   1. [[Application structure]]
