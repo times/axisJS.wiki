@@ -15,5 +15,8 @@
   1. [[Setting up a development environment]]
   1. [[Contribution guidelines]]
   1. [[Application structure]]
+    1. [[Input services]]
+    1. [[Output services]]
+    1. [[Chart rendering services]]
 1. [Roadmap](https://github.com/times/axisJS/blob/master/ROADMAP.md) ([milestones](https://github.com/times/axisJS/milestones?state=open))
 1. [Changelog](https://github.com/times/axisJS/milestones?state=closed)
